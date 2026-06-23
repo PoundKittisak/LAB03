@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">100</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#course">Course</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#movie">Favorite Movie</a></li> </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+
+             <video class="hero__video" autoplay muted loop playsinline>
+        <source src="vdieo/karina.mp4" type="">
+    </video>
+            <p class="hero__greeting">สวัสดี! ฉันชื่อ</p>
+            <h1 class="hero__name">กิตติศักดิ์ นวลประจักร์</h1>
+            <p class="hero__role">Computer Science Student | Web Developer</p>
+            <div class="hero__actions">
+                <a href="#projects" class="btn btn--primary">View My Work</a>
+                <a href="#contact" class="btn btn--outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section__title">About Me</h2>
+            <div class="about__grid">
+                <div class="about__img">
+                    <div class="avatar-placeholder"></div>
+                </div>
+                <div class="about__text">
+                    <h3>นิสิตชั้นปีที่ 3 สาขาวิทยาการคอมพิวเตอร์</h3>
+                    <p>สวัสดีครับ ผมเป็นนักศึกษาที่สนใจด้านเทคโนโลยีและการพัฒนาเว็บแอปพลิเคชัน ชอบเรียนรู้สิ่งใหม่ ๆ โดยเฉพาะการเขียนโปรแกรมและการออกแบบระบบ เป้าหมายของผมคือพัฒนาทักษะให้สามารถสร้างโปรเจกต์ที่ใช้งานได้จริง และเติบโตเป็นนักพัฒนาที่มีคุณภาพ ปัจจุบันกำลังเรียนรู้เกี่ยวกับ Web Development, JavaScript และการพัฒนาโปรเจกต์ร่วมกับเครื่องมือสมัยใหม่</p>
+                    <p>รายวิชาโปรด: Web Application Development | ชอบสร้างสิ่งใหม่ๆ ด้วย Code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--alt" id="course">
+        <div class="container">
+            <h2 class="section__title">Courses</h2>
+            <div class="course__grid">
+                <div class="course-card">
+                    <div class="coursecard__code">0214321</div>
+                    <div class="course-card__name">Web Application Design & Development</div>
+                </div>
+                <div class="course-card">
+                    <div class="coursecard__code">0214322</div>
+                    <div class="course-card__name">Database Systems</div>
+                </div>
+                <div class="course-card">
+                    <div class="coursecard__code">0214323</div>
+                    <div class="course-card__name">Software Engineering</div>
+                </div>
+                <div class="course-card">
+                    <div class="coursecard__code">0214324</div>
+                    <div class="course-card__name">Data Structures & Algorithms</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section__title">Skills</h2>
+            <div class="skills__group">
+                <h3>Frontend</h3>
+                <div class="skills__badges">
+                    <span class="badge badge--blue">HTML5</span>
+                    <span class="badge badge--blue">CSS3</span>
+                    <span class="badge badge--blue">JavaScript</span>
+                    <span class="badge badge--blue">React</span>
+                    <span class="badge badge--blue">Tailwind CSS</span>
+                </div>
+            </div>
+            <div class="skills__group">
+                <h3>Backend & Tools</h3>
+                <div class="skills__badges">
+                    <span class="badge badge--purple">Node.js</span>
+                    <span class="badge badge--purple">Next.js</span>
+                    <span class="badge badge--purple">PostgreSQL</span>
+                    <span class="badge badge--purple">Git</span>
+                    <span class="badge badge--purple">VS Code</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--alt" id="projects">
+        <div class="container">
+            <h2 class="section__title">Projects</h2>
+            <div class="projects__grid">
+                <div class="project-card">
+                    <div class="project-card__img project-card__img--1"></div>
+                    <div class="project-card__body">
+                        <h3>Profile Card</h3>
+                        <p>Profile card สร้างด้วย HTML + CSS Flexbox</p>
+                        <div class="projectcard__tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card__img project-card__img--2"></div>
+                    <div class="project-card__body">
+                        <h3>Personal Website</h3>
+                        <p>เว็บส่วนตัว Single Page พร้อม CSS Animation</p>
+                        <div class="projectcard__tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Flexbox</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card__img project-card__img--3"></div>
+                    <div class="project-card__body">
+                        <h3>Smart Home IoT</h3>
+                        <p>ระบบควบคุมอุปกรณ์ภายในบ้านด้วย IoT และเซนเซอร์อัจฉริยะ</p>
+                        <div class="project-card__tags">
+                            <span>Your Tech</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="movie">
+        <div class="container">
+            <h2 class="section__title">Favorite Movie</h2>
+            <div class="projects__grid">
+                
+                <div class="project-card">
+                    <div class="project-card__img" style="overflow: hidden;">
+                        <img src="images/in.jpg" alt="Interstellar" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-card__body">
+                        <h3>Interstellar</h3>
+                        <p>เป็นภาพยนตร์ไซไฟที่เล่าเรื่องในอนาคตเมื่อโลกกำลังเผชิญวิกฤตอาหารและสิ่งแวดล้อมจนมนุษย์อยู่รอดได้ยาก กลุ่มนักวิทยาศาสตร์จึงค้นพบ “รูหนอน” ใกล้ดาวเสาร์ที่อาจนำไปสู่ดวงดาวใหม่ที่มนุษย์สามารถอาศัยอยู่ได้ อดีตนักบินอวกาศ “คูเปอร์” จึงต้องออกเดินทางผ่านอวกาศและเวลาที่บิดเบี้ยว เพื่อค้นหาดาวเคราะห์ใหม่ให้มนุษยชาติรอดพ้นจากการสูญพันธุ์ พร้อมกับการเสียสละและความผูกพันกับครอบครัวบนโลกที่ผลกระทบจากเวลาที่ต่างกันอย่างรุนแรง</p>
+                        <div class="projectcard__tags">
+                            <span>Sci-Fi</span>
+                            <span>Drama</span>
+                            <span>Adventure</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-card__img" style="overflow: hidden;">
+                        <img src="images/sp.jpg" alt="Spider-Man: Across the Spider-Verse" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-card__body">
+                        <h3>Spider-Man: Across the Spider-Verse</h3>
+                        <p>เป็นภาพยนตร์แอนิเมชันที่เล่าเรื่องของ “ไมลส์ โมราเลส” ที่ต้องเดินทางข้ามมัลติเวิร์ส (จักรวาลคู่ขนาน) และได้พบกับเหล่า Spider-Man จากโลกต่าง ๆ แต่กลับเกิดความขัดแย้งเกี่ยวกับ “ชะตากรรมของฮีโร่” ทำให้ไมลส์ต้องตัดสินใจเลือกเส้นทางของตัวเอง พร้อมการผจญภัยที่เต็มไปด้วยแอ็กชันและภาพสไตล์สุดล้ำ</p>
+                        <div class="projectcard__tags">
+                            <span>Action</span>
+                            <span>Animation</span>
+                            <span>Sci-Fi</span>
+                            <span>Adventure</span>
+                            <span>Superhero</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-card__img" style="overflow: hidden;">
+                        <img src="images/up.jpg" alt="Up" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-card__body">
+                        <h3>Up</h3>
+                        <p>เป็นภาพยนตร์แอนิเมชันจาก Pixar ที่เล่าเรื่องของ “คาร์ล เฟรดริกเซน” ชายชราผู้ผูกบ้านทั้งหลังด้วยลูกโป่งเพื่อออกเดินทางไปตามความฝันที่เคยสัญญากับภรรยาผู้ล่วงลับ แต่กลับต้องพาเด็กชายลูกเสือ “รัสเซล” ร่วมผจญภัยไปด้วย การเดินทางครั้งนี้เต็มไปด้วยมิตรภาพ ความอบอุ่น และการค้นหาความหมายของชีวิต</p>
+                        <div class="projectcard__tags">
+                            <span>Animation</span>
+                            <span>Adventure</span>
+                            <span>Comedy-Drama</span>
+                            <span>Fantasy</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--alt" id="contact">
+        <div class="container">
+            <h2 class="section__title">Contact Me</h2>
+            <div class="contact__layout">
+                <div class="contact__info">
+                    <p>📧 <a href="mailto:kittisak.n1504@email.com">kittisak.n1504@email.com</a></p>
+                    <p>🔗 <a href="https://github.com/poundkittisak" target="_blank">github.com/poundkittisak</a></p>
+                     <p>📸 <a href="https://www.instagram.com/pn_kahn" target="_blank">Instagram :pn_kahn
+                    <p>📍 มหาวิทยาลัยทักษิณ, พัทลุง</p>
+                </div>
+                <form class="contact__form">
+                    <input type="text" placeholder="ชื่อของคุณ" class="form-input" required>
+                    <input type="email" placeholder="อีเมล" class="form-input" required>
+                    <textarea placeholder="ข้อความ" rows="4" class="form-input" required></textarea>
+                    <button type="submit" class="btn btn--primary">ส่งข้อความ</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2569 กิตติศักดิ์ นวลประจักร์ | Built with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
